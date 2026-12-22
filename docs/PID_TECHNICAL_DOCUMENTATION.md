@@ -272,3 +272,23 @@ The software PID controller has successfully completed its initial development, 
 
 The next step is physical implementation and experimental validation.
 
+
+
+\## Anti-Windup Protection
+
+
+
+The PID controller uses integral anti-windup protection
+
+to prevent excessive integral accumulation when the
+
+controller output reaches its saturation limits.
+
+
+
+This improves controller stability and helps the
+
+system recover when the output returns to its
+
+normal operating range.
+
