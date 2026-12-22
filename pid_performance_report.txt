@@ -1,0 +1,15 @@
+ROBOT RACHMAT - PID PERFORMANCE ANALYSIS
+=======================================================
+Total Samples        : 3000
+Simulation Duration : 29.990 seconds
+Setpoint             : 100.00 RPM
+Final Output         : 99.96 RPM
+Average Final Output : 99.94 RPM
+Overshoot            : 0.00 %
+Steady State Error   : 0.062 RPM
+Rise Time            : 7.150 s
+Settling Time        : 13.940 s
+
+PERFORMANCE EVALUATION
+GOOD - PID response meets basic performance criteria.
+=======================================================
